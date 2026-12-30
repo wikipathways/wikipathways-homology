@@ -1,12 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<Pathway xmlns="http://pathvisio.org/GPML/2013a" Name="SRF and miRs in smooth muscle differentiation and proliferation" Data-Source="WikiPathways" Version="WP1991_Dr" Last-Modified="20210522150928" Organism="Danio rerio">
+<Pathway xmlns="http://pathvisio.org/GPML/2013a" Name="SRF and miRs in smooth muscle differentiation and proliferation" Data-Source="WikiPathways" Version="WP1991_Dr" Last-Modified="20261230150455" Organism="Danio rerio">
   <Comment Source="WikiPathways-description">Smooth muscle cells exhibit a unique plasticity, in that they are able to oscillate between proliferative and more quiescent, differentiated states. These two states are determined, in part, by a network of transcription factors, including Klf-4, Elk-1 and serum response factor (SRF), that regulate expression of genes controlling smooth muscle cell status. Two smooth muscle-enriched, co-transcribed microRNAs (miRNAs), miR-143 and miR-145, cooperatively target this transcription factor network to promote smooth muscle cell differentiation. miR-145 also acts in a positive feed-foward regulatory loop to enhance expression of the smooth muscle regulator, Myocardin (Myocd), which cooperates with SRF to activate transcription of miR-143/145. Conversely, the cardiac and skeletal muscle-enriched miRNA, miR-133, which is also under transcriptional control of both SRF and Mef2C, acts in a negative feed-back loop to decrease SRF translation. Other miRNAs, including miR-214 and miR-199a, also target SRF, limiting its activity in specific cell types.</Comment>
   <Comment Source="ECO">ECO:0007481 - biological system reconstruction evidence based on orthology evidence used in automatic assertion</Comment>
-  <Comment Source="HomologyMapper">This pathway was inferred from Homo sapiens pathway WP1991.gpml (WP1991_r117830) with a 88.0% conversion rate.</Comment>
+  <Comment Source="HomologyMapper">This pathway was inferred from Homo sapiens pathway WP1991.gpml (WP1991_r20261230150455) with a 91.0% conversion rate.</Comment>
   <Graphics BoardWidth="1084.4117647058822" BoardHeight="929.9999999999999" />
-  <DataNode TextLabel="MIR143" GraphId="a9379" Type="RNA">
+  <DataNode TextLabel="dre-mir-143" GraphId="a9379" Type="Rna">
+    <Comment Source="HomologyMapper">Homology Mapping from Homo sapiens to Danio rerio: Original ID = En:ENSG00000284182</Comment>
     <Graphics CenterX="660.4257718219441" CenterY="177.23116548615576" Width="80.0" Height="20.0" ZOrder="32768" FontSize="10" Valign="Middle" Color="990099" />
-    <Xref Database="Ensembl" ID="ENSG00000284182" />
+    <Xref Database="Ensembl" ID="ENSDARG00000082513" />
   </DataNode>
   <DataNode TextLabel="camk2d1" GraphId="b2040" Type="GeneProduct">
     <Comment Source="HomologyMapper">Homology Mapping from Homo sapiens to Danio rerio: Original ID = En:ENSG00000145349</Comment>
@@ -28,18 +29,20 @@
     <Graphics CenterX="356.32982924079545" CenterY="498.2531282758766" Width="80.0" Height="20.0" ZOrder="32768" FontSize="10" Valign="Middle" />
     <Xref Database="Ensembl" ID="ENSDARG00000102867" />
   </DataNode>
-  <DataNode TextLabel="MIR199A1" GraphId="bb78a" Type="RNA" GroupRef="c8281">
+  <DataNode TextLabel="dre-mir-199-3" GraphId="bb78a" Type="Rna" GroupRef="c8281">
+    <Comment Source="HomologyMapper">Homology Mapping from Homo sapiens to Danio rerio: Original ID = En:ENSG00000207752</Comment>
     <Graphics CenterX="431.2481337712754" CenterY="637.4930682933073" Width="80.0" Height="20.0" ZOrder="32768" FontSize="10" Valign="Middle" Color="990099" />
-    <Xref Database="Ensembl" ID="ENSG00000207752" />
+    <Xref Database="Ensembl" ID="ENSDARG00000081869" />
   </DataNode>
   <DataNode TextLabel="mef2d" GraphId="bbfe5" Type="GeneProduct" GroupRef="bddc2">
     <Comment Source="HomologyMapper">Homology Mapping from Homo sapiens to Danio rerio: Original ID = En:ENSG00000116604</Comment>
     <Graphics CenterX="552.1018546634938" CenterY="798.611952415856" Width="80.0" Height="20.0" ZOrder="32768" FontSize="10" Valign="Middle" />
     <Xref Database="Ensembl" ID="ENSDARG00000040237" />
   </DataNode>
-  <DataNode TextLabel="MIR214" GraphId="c45fc" Type="RNA" GroupRef="c8281">
+  <DataNode TextLabel="mir214a" GraphId="c45fc" Type="Rna" GroupRef="c8281">
+    <Comment Source="HomologyMapper">Homology Mapping from Homo sapiens to Danio rerio: Original ID = En:ENSG00000283844</Comment>
     <Graphics CenterX="431.2481337712754" CenterY="657.4930682933073" Width="80.0" Height="20.0" ZOrder="32768" FontSize="10" Valign="Middle" Color="990099" />
-    <Xref Database="Ensembl" ID="ENSG00000283844" />
+    <Xref Database="Ensembl" ID="ENSDARG00000083042" />
   </DataNode>
   <DataNode TextLabel="nkx2.5" GraphId="c948a" Type="GeneProduct">
     <Comment Source="HomologyMapper">Homology Mapping from Homo sapiens to Danio rerio: Original ID = En:ENSG00000183072</Comment>
@@ -50,9 +53,10 @@
     <Graphics CenterX="558.8445251058688" CenterY="339.5281306715065" Width="171.57894736842104" Height="20.0" ZOrder="32768" FontWeight="Bold" FontSize="12" Valign="Middle" ShapeType="None" Color="14961e" />
     <Xref Database="" ID="" />
   </DataNode>
-  <DataNode TextLabel="MIR133A2" GraphId="d1411" Type="RNA" GroupRef="d84a9">
+  <DataNode TextLabel="dre-mir-133a-2" GraphId="d1411" Type="Rna" GroupRef="d84a9">
+    <Comment Source="HomologyMapper">Homology Mapping from Homo sapiens to Danio rerio: Original ID = En:ENSG00000284508</Comment>
     <Graphics CenterX="591.9704776098205" CenterY="720.8807749627425" Width="80.0" Height="20.0" ZOrder="32768" FontSize="10" Valign="Middle" Color="990099" />
-    <Xref Database="Ensembl" ID="ENSG00000284508" />
+    <Xref Database="Ensembl" ID="ENSDARG00000081687" />
   </DataNode>
   <DataNode TextLabel="ccnd2b" GraphId="d2125" Type="GeneProduct">
     <Comment Source="HomologyMapper">Homology Mapping from Homo sapiens to Danio rerio: Original ID = En:ENSG00000118971</Comment>
@@ -64,18 +68,20 @@
     <Graphics CenterX="356.32982924079545" CenterY="479.9119702164085" Width="80.0" Height="20.0" ZOrder="32768" FontSize="10" Valign="Middle" />
     <Xref Database="" ID="" />
   </DataNode>
-  <DataNode TextLabel="MIR145" GraphId="dd642" Type="RNA">
+  <DataNode TextLabel="dre-mir-145" GraphId="dd642" Type="Rna">
+    <Comment Source="HomologyMapper">Homology Mapping from Homo sapiens to Danio rerio: Original ID = En:ENSG00000276365</Comment>
     <Graphics CenterX="356.3298292407955" CenterY="177.23116548615576" Width="80.0" Height="20.0" ZOrder="32768" FontSize="10" Valign="Middle" Color="990099" />
-    <Xref Database="Ensembl" ID="ENSG00000276365" />
+    <Xref Database="Ensembl" ID="ENSDARG00000083100" />
   </DataNode>
   <DataNode TextLabel="elk1" GraphId="eefd3" Type="GeneProduct">
     <Comment Source="HomologyMapper">Homology Mapping from Homo sapiens to Danio rerio: Original ID = En:ENSG00000126767</Comment>
     <Graphics CenterX="660.4257718219441" CenterY="247.45036713977285" Width="80.0" Height="20.0" ZOrder="32768" FontSize="10" Valign="Middle" />
     <Xref Database="Ensembl" ID="ENSDARG00000078066" />
   </DataNode>
-  <DataNode TextLabel="MIR133A1" GraphId="ef0e5" Type="RNA" GroupRef="d84a9">
+  <DataNode TextLabel="dre-mir-133a-2" GraphId="ef0e5" Type="Rna" GroupRef="d84a9">
+    <Comment Source="HomologyMapper">Homology Mapping from Homo sapiens to Danio rerio: Original ID = En:ENSG00000283927</Comment>
     <Graphics CenterX="591.9704776098207" CenterY="700.8807749627425" Width="80.00000000000003" Height="20.000000000000007" ZOrder="32768" FontSize="10" Valign="Middle" Color="990099" />
-    <Xref Database="Ensembl" ID="ENSG00000283927" />
+    <Xref Database="Ensembl" ID="ENSDARG00000081687" />
   </DataNode>
   <DataNode TextLabel="mef2aa" GraphId="f9c74" Type="GeneProduct" GroupRef="bddc2">
     <Comment Source="HomologyMapper">Homology Mapping from Homo sapiens to Danio rerio: Original ID = En:ENSG00000068305</Comment>
@@ -432,11 +438,6 @@
   <Group GroupId="b33b1" GraphId="b33b1" Style="Group" />
   <InfoBox CenterX="0.0" CenterY="0.0" />
   <Biopax>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">miRNA pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000808</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
-    </bp:openControlledVocabulary>
     <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="e33">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">19015276</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
@@ -468,6 +469,16 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ivey KN</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Srivastava D</bp:AUTHORS>
     </bp:PublicationXref>
+    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
+      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">miRNA pathway</bp:TERM>
+      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000808</bp:ID>
+      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    </bp:openControlledVocabulary>
+    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
+      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">smooth muscle cell neural crest derived</bp:TERM>
+      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CL:0000027</bp:ID>
+      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cell Ontology</bp:Ontology>
+    </bp:openControlledVocabulary>
     <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="d95">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">21473868</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
@@ -490,11 +501,6 @@
       <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">microRNA pathway</bp:TERM>
       <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000808</bp:ID>
       <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
-    </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">smooth muscle cell neural crest derived</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CL:0000027</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cell Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
     <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
       <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">smooth muscle myoblast</bp:TERM>
